@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    *{
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+        font-family: sans-serif;
+    
+    }
+    body {
+        background: linear-gradient(135deg, #ffb347, #ffcc33);
+        color: #333;
+        line-height: 1.6;
+    }
+    header {
+        text-align: center;
+        background: linear-gradient(#FF416C,#FF4B2B);
+        padding: 20px 15px;
+        box-shadow: inset 1px 2px 5px grey,1px 2px 2px black;
+       }
+       nav {
+        background: black;
+        padding: 15px 0px;
+       }
+        nav ul {
+            display: flex;
+            padding: 15px;
+            justify-content: center;
+            list-style: none;
+
+       }
+       nav li{
+        padding: 30px;
+        font-size: 25px;
+        margin: 0 20px;
+       }
+       nav a{
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        transition:color (0.3) ease;
+       }
+       nav a:hover{
+        color: #ffcc33;
+       }
+       #home {
+  text-align: center;
+  padding: 80px 20px;
+  background: white;
+  border-radius: 20px;
+  width: 80%;
+  max-width: 900px;
+  margin: 40px auto;
+  box-shadow: 2px 5px 5px grey;
+
+}
+#home button {
+    font-size: 20px;
+    border-radius: 6px;
+    background: linear-gradient(90deg, #ff6a00, #ffcc33);
+    transition: ease(0.3);
+    padding: 10px;
+
+}
+#home button:hover{
+    transform: scale(1.04);
+}
+section {
+    text-align: center;
+    background: white;
+    width: 80%;
+    margin: 40px auto;
+    text-decoration: none;
+    max-width: 900%;
+    border-radius: 20px;
+    box-shadow: 5px 5px 5px grey;
+    
+}
+section h2 {
+  color: #ff6a00;
+  margin-bottom: 15px;
+}
+#services ul {
+  list-style: none;
+  margin-top: 5px;
+}
+#services li {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input,textarea{
+    padding: 10px;
+    width: 70%;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+label {
+    font-size: 20px;
+    padding: 10px;
+}
+form button {
+     background: linear-gradient(90deg, #00b09b, #96c93d);
+     color: white;
+     width: 40%;
+     padding: 20px;
+     margin: 20px auto;
+     border-radius: 10px;
+     cursor: pointer;
+     transition:all ease (0.3);
+}
+form button:hover{
+    transform: scale(1.04);
+    box-shadow: 3px 3px 3px grey,inset 1px 1px 1px gold
+}
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <h1>Welcome to My Portfolio</h1>
+    <p>Web Developer | Designer | Creator</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h2>Home</h2>
+    <p>Hello! I'm a passionate front-end developer who loves creating interactive and beautiful websites.</p>
+    <button>Explore More</button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I’m a web designer and developer who enjoys turning creative ideas into functional digital experiences.</p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Services</h2>
+    <ul>
+      <li>Web Design</li>
+      <li>Front-End Development</li>
+      <li>UI/UX Design</li>
+    </ul>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input id="name" type="text" placeholder="Enter your name" required>
+
+      <label for="email">Email:</label>
+      <input id="email" type="email" placeholder="Enter your email" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" placeholder="Your message here..." required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 My Portfolio | All rights reserved</p>
+  </footer>
+
+</body>
+</html>
